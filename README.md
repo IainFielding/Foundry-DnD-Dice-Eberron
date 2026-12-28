@@ -6,7 +6,65 @@ Roll with dice from the Eberron of Dungeons & Dragons in Foundry VTT. There are 
 
 > **For personal use only.** You're welcome to install the module and roll its dice in your own games. Please don't copy, reuse, share or republish any of it. Only Foundry Gaming, which makes Foundry VTT, may distribute it. This isn't an open source project, and contributions aren't accepted. See the [LICENSE](LICENSE).
 
-[Installing](#installing) · [Choosing your dice](#choosing-your-dice) · [Settings](#settings) · [Coins](#coins) · [Hidden rolls](#hidden-rolls) · [The dice](#the-dice) · [Sogrom's other dice](#sogroms-other-dice)
+[The dice](#the-dice) · [Installing](#installing) · [Choosing your dice](#choosing-your-dice) · [Settings](#settings) · [Coins](#coins) · [Hidden rolls](#hidden-rolls) · [Sogrom's other dice](#sogroms-other-dice)
+
+## The dice
+
+Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) and a coin. These are the d20s, as they look in Foundry. Sets marked 🔆 also glow.
+
+[Eberron: Forge of the Artificer](#eberron-forge-of-the-artificer) · [Eberron: Rising from the Last War](#eberron-rising-from-the-last-war)
+
+### Eberron: Forge of the Artificer
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/warforged.webp" width="190" alt="Warforged d20"><br>
+      <b>Warforged</b><br>Bronze gears over a warm core
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/lightningrail.webp" width="190" alt="Lightning Rail d20"><br>
+      <b>Lightning Rail 🔆</b><br>Bolts racing from stone to stone
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/dragonshards.webp" width="190" alt="Dragonshards d20"><br>
+      <b>Dragonshards</b><br>Gold, crimson and blue shards that catch the light
+    </td>
+  </tr>
+</table>
+
+### Eberron: Rising from the Last War
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/sharn.webp" width="190" alt="Sharn, City of Towers d20"><br>
+      <b>Sharn, City of Towers</b><br>Lit towers and bridges at dusk, with skycoaches passing
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/airship.webp" width="190" alt="Lyrandar Airship d20"><br>
+      <b>Lyrandar Airship 🔆</b><br>Ships in the clouds, in their rings of fire
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/silverflame.webp" width="190" alt="The Silver Flame d20"><br>
+      <b>The Silver Flame 🔆</b><br>A tall, cold fire that holds back the dark
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/mournland.webp" width="190" alt="The Mournland d20"><br>
+      <b>The Mournland</b><br>Jagged glass, gray mist and living spells
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/dragonmarks.webp" width="190" alt="Dragonmarks d20"><br>
+      <b>Dragonmarks 🔆</b><br>Curling marks that blaze with power
+    </td>
+    <td align="center" valign="top" width="200">
+      <img src="docs/moving/lordofblades.webp" width="190" alt="The Lord of Blades d20"><br>
+      <b>The Lord of Blades</b><br>Ranks of steel, thrust up from the forge
+    </td>
+  </tr>
+</table>
 
 ## Installing
 
@@ -46,64 +104,6 @@ Flip a coin with `/roll 1dc`. It's gold in every set, with the set's own emblem 
 ## Hidden rolls
 
 Each set has its own ghost dice, with "?" on every side, so a hidden roll doesn't give its result away. They don't move or glow. Turn on **Show Ghost dice for hidden rolls** in Dice So Nice's settings.
-
-## The dice
-
-Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) and a coin. Sets marked 🔆 also glow.
-
-[Eberron: Forge of the Artificer](#eberron-forge-of-the-artificer) · [Eberron: Rising from the Last War](#eberron-rising-from-the-last-war)
-
-### Eberron: Forge of the Artificer
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/warforged/picture.webp" width="128" alt="Warforged d20"><br>
-      <b>Warforged</b><br>Bronze gears over a warm core
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/lightningrail/picture.webp" width="128" alt="Lightning Rail d20"><br>
-      <b>Lightning Rail 🔆</b><br>Bolts racing from stone to stone
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/dragonshards/picture.webp" width="128" alt="Dragonshards d20"><br>
-      <b>Dragonshards</b><br>Gold, crimson and blue shards that catch the light
-    </td>
-  </tr>
-</table>
-
-### Eberron: Rising from the Last War
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/sharn/picture.webp" width="128" alt="Sharn, City of Towers d20"><br>
-      <b>Sharn, City of Towers</b><br>Lit towers and bridges at dusk, with skycoaches passing
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/airship/picture.webp" width="128" alt="Lyrandar Airship d20"><br>
-      <b>Lyrandar Airship 🔆</b><br>Ships in the clouds, in their rings of fire
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/silverflame/picture.webp" width="128" alt="The Silver Flame d20"><br>
-      <b>The Silver Flame 🔆</b><br>A tall, cold fire that holds back the dark
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/mournland/picture.webp" width="128" alt="The Mournland d20"><br>
-      <b>The Mournland</b><br>Jagged glass, gray mist and living spells
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/dragonmarks/picture.webp" width="128" alt="Dragonmarks d20"><br>
-      <b>Dragonmarks 🔆</b><br>Curling marks that blaze with power
-    </td>
-    <td align="center" valign="top" width="200">
-      <img src="assets/dice/lordofblades/picture.webp" width="128" alt="The Lord of Blades d20"><br>
-      <b>The Lord of Blades</b><br>Ranks of steel, thrust up from the forge
-    </td>
-  </tr>
-</table>
 
 ## Sogrom's other dice
 
