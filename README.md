@@ -19,8 +19,8 @@ Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) an
 <table>
   <tr>
     <td align="center" valign="top" width="200">
-      <img src="docs/moving/warforged.webp" width="190" alt="Warforged d20"><br>
-      <b>Warforged</b><br>Bronze gears over a warm core
+      <img src="docs/moving/warforged.webp" width="190" alt="The Last War d20"><br>
+      <b>The Last War</b><br>Bronze gears over a warm core
     </td>
     <td align="center" valign="top" width="200">
       <img src="docs/moving/lightningrail.webp" width="190" alt="Lightning Rail d20"><br>
